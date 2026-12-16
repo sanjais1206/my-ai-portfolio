@@ -113,3 +113,6 @@ actual outcomes here before submission.
   point and add `GROQ_API_KEY` in app Secrets.
 - Live app link: **Not deployed yet.** Add the Streamlit Community Cloud URL
   after deployment.
+
+
+  LINK == https://my-ai-portfolio-e4dne2vriev3bmu3rbnsvj.streamlit.app/
