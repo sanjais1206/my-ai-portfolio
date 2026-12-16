@@ -1,0 +1,4 @@
+Extract the distinct complaints from this single guest review. Use only its text as evidence.
+
+Review:
+{review}

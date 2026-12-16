@@ -1,0 +1,4 @@
+Draft a professional management response to this review. Do not add facts that are not in the review.
+
+Review:
+{review}
